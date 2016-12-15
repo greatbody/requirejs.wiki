@@ -2,5 +2,5 @@
 
 # 分类查看
 
-- [RequireJS单独使用](./)
+- [RequireJS单独使用](./1.-requirejs)
 - [RequireJS与Rails混合使用](./)
