@@ -3,4 +3,4 @@
 # 分类查看
 
 - [RequireJS单独使用](./1.-requirejs)
-- [RequireJS与Rails混合使用](./)
+- [RequireJS与Rails混合使用](./2.-requirejs-rails)
