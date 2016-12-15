@@ -1,6 +1,6 @@
 ### 导航
 
-[首页](http://0.0.0.0:4567/Home)
+[首页](/Home)
 
 这里介绍如何使用RequireJS以及rails
 
