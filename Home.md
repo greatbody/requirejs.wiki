@@ -1,1 +1,1 @@
-Welcome to the requirejs wiki!
+这里介绍如何使用RequireJS以及rails
